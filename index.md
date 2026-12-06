@@ -59,7 +59,7 @@ Flat monthly fee in USD. No credits and no per-record bill.
 | Team | $399 a month |
 | Max | $999 a month |
 
-Paid plans have published fair-use limits per rolling five hours and per week. Records count only when data comes back; an empty search uses no records.
+Paid plans have published fair-use limits per rolling eight hours and per week. Records count only when data comes back; an empty search uses no records.
 
 ## Data and coverage
 

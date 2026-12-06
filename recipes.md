@@ -12,7 +12,7 @@ Short, tested patterns for the Leadsets MCP server and REST API. The prompts wor
 
 Prompt:
 
-> Check my Leadsets usage and tell me how many search and enrichment records I have left in this five-hour window and this week.
+> Check my Leadsets usage and tell me how many search and enrichment records I have left in this eight-hour window and this week.
 
 `get_usage` costs nothing. Agents should call it before any large job and split the job across windows if it would cross a limit.
 
