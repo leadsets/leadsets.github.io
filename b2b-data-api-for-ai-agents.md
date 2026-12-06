@@ -46,7 +46,7 @@ Leadsets is a B2B data API and remote MCP server for AI agents. The same eight t
 - Team: $399 a month
 - Max: $999 a month
 
-Paid plans have published fair-use limits per rolling five hours and per week, plus a concurrent-search cap. Records count only when data comes back, so an empty search uses no records.
+Paid plans have published fair-use limits per rolling eight hours and per week, plus a concurrent-search cap. Records count only when data comes back, so an empty search uses no records.
 
 ## A typical agent run
 

@@ -38,7 +38,7 @@ All eight tools work over MCP (`https://mcp.leadsets.ai`, OAuth sign-in, nothing
 | Team | $399 / month |
 | Max | $999 / month |
 
-There are no credits and no per-record bill. Paid plans have published fair-use limits per rolling five hours and per week, plus a concurrent-search cap. Records count only when data comes back; an empty search uses no records. Scrape unit packs are an optional add-on on paid plans.
+There are no credits and no per-record bill. Paid plans have published fair-use limits per rolling eight hours and per week, plus a concurrent-search cap. Records count only when data comes back; an empty search uses no records. Scrape unit packs are an optional add-on on paid plans.
 
 ## How to switch a workflow in an afternoon
 

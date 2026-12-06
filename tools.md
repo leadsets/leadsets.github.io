@@ -53,7 +53,7 @@ Uncertain results are not rounded up to valid, and invalid emails are not served
 
 ## Limits and errors
 
-Paid plans are a flat monthly fee (Solo $29, Pro $99, Team $399, Max $999) with published fair-use limits per rolling five hours and per week, plus a concurrent-search cap. Over a limit, the API answers `429` with a `Retry-After` header and a machine-readable `error.type` (`window_full`, `weekly_limit` or `too_many_concurrent`). Paid calls accept an `Idempotency-Key`, so retries never count twice; the SDKs send one for you. See [limits and costs](https://www.leadsets.ai/docs/limits).
+Paid plans are a flat monthly fee (Solo $29, Pro $99, Team $399, Max $999) with published fair-use limits per rolling eight hours and per week, plus a concurrent-search cap. Over a limit, the API answers `429` with a `Retry-After` header and a machine-readable `error.type` (`window_full`, `weekly_limit` or `too_many_concurrent`). Paid calls accept an `Idempotency-Key`, so retries never count twice; the SDKs send one for you. See [limits and costs](https://www.leadsets.ai/docs/limits).
 
 ## SDKs
 
