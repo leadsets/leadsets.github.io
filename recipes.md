@@ -79,7 +79,7 @@ Prompt:
 
 > Use Leadsets scrape_jobs on these five company domains and list any open sales or marketing roles with title, team, location and date.
 
-Scraping uses scrape units, an add-on on paid plans: `scrape_jobs` counts 1 unit per open role returned, capped with `limit`. For a ready-made watcher that prints only new roles, see [job-intent-agent](https://github.com/leadsets/job-intent-agent).
+Scraping uses scrape units, included on every plan (Free: 50 lifetime) with more from packs on paid plans: `scrape_jobs` counts 1 unit per open role returned, capped with `limit`. For a ready-made watcher that prints only new roles, see [job-intent-agent](https://github.com/leadsets/job-intent-agent).
 
 ## 7. Account research in one pass
 
@@ -92,6 +92,6 @@ Prompt:
 - [gtm-recipes](https://github.com/leadsets/gtm-recipes): ICP list builders, verification scripts and MCP prompts
 - [n8n-workflows](https://github.com/leadsets/n8n-workflows): ready-to-import n8n workflows
 - [leadsets-skills](https://github.com/leadsets/leadsets-skills): fifty free, MIT-licensed SKILL.md playbooks
-- [Leadsets docs](https://www.leadsets.ai/docs) · [Pricing](https://www.leadsets.ai/pricing) · [Join the waitlist](https://www.leadsets.ai/signup) (public launch 10 December 2026)
+- [Leadsets docs](https://www.leadsets.ai/docs) · [Pricing](https://www.leadsets.ai/pricing) · [Sign up free](https://www.leadsets.ai/signup)
 
 [Back to the Leadsets developer hub](./)

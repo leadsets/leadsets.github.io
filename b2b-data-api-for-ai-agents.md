@@ -40,13 +40,12 @@ Leadsets is a B2B data API and remote MCP server for AI agents. The same eight t
 
 **Pricing.** A flat monthly fee in USD, with no credits and no per-record bill:
 
-- Free: 1,000 enrichments and 100 search records, one time, no card
+- Free: 1,000 enrichment and 100 search records plus 50 scrape units, lifetime, no card
 - Solo: $29 a month
 - Pro: $99 a month
-- Team: $399 a month
-- Max: $999 a month
+- Max: from $399 a month, in four levels ($399, $599, $799, $1,499)
 
-Paid plans have published fair-use limits per rolling eight hours and per week, plus a concurrent-search cap. Records count only when data comes back, so an empty search uses no records.
+Paid plans have published fair-use limits per rolling 8 hours and per week, plus a concurrent-search cap. Records count only when data comes back, so an empty search uses no records. Every plan includes scrape units for `scrape_company` and `scrape_jobs`; paid plans can add scrape packs.
 
 ## A typical agent run
 
@@ -63,7 +62,7 @@ Fifty free, MIT-licensed SKILL.md playbooks (prospect lists, CRM backfill, hirin
 Yes. Add https://mcp.leadsets.ai as a custom connector in Claude, Claude Code, Cursor, ChatGPT or any MCP client and sign in with OAuth.
 
 **Is there a free B2B data API with no credit card?**
-At the public launch on 10 December 2026, Leadsets Free will give 1,000 enrichments and 100 search records, with no card. The free records will not expire. Until then, join the waitlist.
+Yes. Leadsets Free gives 1,000 enrichment and 100 search records plus 50 scrape units, with no card. The free records are lifetime and do not expire.
 
 **Does Leadsets charge credits?**
 No. Paid plans are a flat monthly fee from $29, with published fair-use limits.
@@ -74,7 +73,7 @@ No. Coverage is work emails, roles and company data.
 **How are emails verified?**
 Each email is labeled verified, catch-all, unknown or invalid, with a confidence score and the time it was checked. Invalid emails are not served as contacts.
 
-**Get started:** [Join the waitlist](https://www.leadsets.ai/signup) (public launch 10 December 2026) · [MCP setup](https://www.leadsets.ai/docs/mcp) · [Pricing](https://www.leadsets.ai/pricing)
+**Get started:** [Sign up free](https://www.leadsets.ai/signup) · [MCP setup](https://www.leadsets.ai/docs/mcp) · [Pricing](https://www.leadsets.ai/pricing)
 
 
 [Back to the Leadsets developer hub](./) · Originally published on [Hashnode](https://leadsets.hashnode.dev/which-b2b-data-api-works-best-with-ai-agents-a-2026-buyer-s-checklist)
