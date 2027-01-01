@@ -51,15 +51,14 @@ The SDKs support idempotency keys, cursor pagination and Retry-After headers.
 
 Flat monthly fee in USD. No credits and no per-record bill.
 
-| Plan | Price |
-|---|---|
-| Free | 1,000 enrichments and 100 search records, no card |
-| Solo | $29 a month |
-| Pro | $99 a month |
-| Team | $399 a month |
-| Max | $999 a month |
+| Plan | Price | Enrich / search records per 8 hours | Scrape units included |
+|---|---|---|---|
+| Free | $0, no card | 1,000 enrichment and 100 search records in total (lifetime) | 50, lifetime |
+| Solo | $29 a month | 750 / 375 | 500 a month |
+| Pro | $99 a month | 11,250 / 5,625 | 2,500 a month |
+| Max | from $399 a month, in four levels ($399, $599, $799, $1,499) | 75,000 / 37,500 up to 187,500 / 93,750 | 10,000 to 40,000 a month |
 
-Paid plans have published fair-use limits per rolling eight hours and per week. Records count only when data comes back; an empty search uses no records.
+Paid plans have published fair-use limits per rolling 8 hours and per week (the weekly limit is five times the 8-hour one). Every plan includes scrape units; included units renew each billing month and don't roll over. Paid plans can add scrape packs (1,000, 5,000 or 20,000 units), which are spent after the included units and don't renew. Records count only when data comes back; an empty search uses no records.
 
 ## Data and coverage
 
@@ -72,10 +71,10 @@ Records come from licensed suppliers and public sources Leadsets is permitted to
 
 ## FAQ
 
-**Is there a free plan?** Yes, at the public launch on 10 December 2026: 1,000 enrichments and 100 search records, with no card. Until then, join the waitlist.
+**Is there a free plan?** Yes: 1,000 enrichment and 100 search records plus 50 scrape units, lifetime, with no card.
 
 **Do I need an API key for MCP?** No. The MCP server uses OAuth sign-in. REST calls use a bearer key.
 
 **Does Leadsets include phone numbers?** No. Coverage is work emails, roles and company data.
 
-**How do I start?** [Join the waitlist](https://www.leadsets.ai/signup) (public launch 10 December 2026; free plan with 1,000 enrichments and 100 search records, no card, at launch).
+**How do I start?** [Sign up free](https://www.leadsets.ai/signup): 1,000 enrichment and 100 search records plus 50 scrape units, lifetime, no card.
